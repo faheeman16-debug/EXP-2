@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:Faheema N** | | **Reg. No.:26001912** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:4/12/2026** | | **Batch / Section:** | |
 
 ---
 
