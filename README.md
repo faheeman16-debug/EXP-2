@@ -82,27 +82,24 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Field current If (A) | Generated EMF Eg (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |115 |0.16 |
+| 2 |120 |0.18 |
+| 3 | 126|0.20 |
+| 4 |129 |0.21 |
+| 5 |133 |0.23 |
+| 6 |138 |0.28 |
+| 7 |142 |0.30 |
 
 ### B. Load test
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |1.2 |220 |
+| 2 |2.0 |212 |
+| 3 |3.6 |205 |
+| 4 |7 |195 |
+| 5 |10.2 |184 |
+| 6 |12.7 |176 |
 
 ## FORMULA
 
@@ -110,20 +107,21 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature current (A); IL – load current (A); If – field current (A); Ra – armature resistance (Ω).
 
-## MODEL GRAPH
+
+
+
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+![alt text](<../expt2/open graph test.png>)
+![alt text](<../expt2/Screenshot 2026-12-04 202901.png>)
 
-**Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+![alt text](<../expt2/load test.png>)
 
-**Figure 5:** Load characteristics
-
+![alt text](<../expt2/Screenshot 2026-12-04 202910.png>)
 ## RESULT
 
 Thus, the open circuit and load tests were conducted on the D.C. shunt generator, and its open circuit and load characteristics were obtained.
